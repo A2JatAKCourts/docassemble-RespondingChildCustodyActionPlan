@@ -2,6 +2,7 @@
 include:
   - docassemble.AssemblyLine:assembly_line.yml
   - docassemble.AKA2JBranding:custom_organization.yml
+  - docassemble.AKA2JBranding:al_organization_title_action_plan.yml
   - docassemble.AKA2JBranding:aka2j_templates.yml   
   - docassemble.AKA2JBranding:aka2j_answer_templates.yml    
   - docassemble.AKA2JBranding:aka2j_motion_response_templates.yml    
@@ -11,7 +12,7 @@ include:
 ---
 metadata:
   title: >-
-    Responding in your child custody case  - action plan
+    Responding in your child custody case
   short title: >-
     Child custody responding
   description: |-
